@@ -168,7 +168,7 @@ const App = () => {
       </div>
       <h1 className="title">UC2: Desenvolver algoritmos </h1>
       <h2 className="title2"> Trabalho 1: Teoria e Prática</h2>
-      <h5 className="title3"> Professora: Dalvana Ribeiro       |   Turma: TDS251TPSG</h5>
+      <h5 className="title3"> Professora: Dalvana Ribeiro       |   Turma: TDS261T</h5>
       
       
       <div className="progress-container">
